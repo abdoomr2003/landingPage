@@ -1,0 +1,171 @@
+{
+  "sections": {
+    "nav": {
+      "links": {
+        "features": "Features",
+        "how-it-works": "How it works",
+        "for-clinics": "For Clinics",
+        "faq": "FAQ"
+      },
+      "menuLabel": "Open menu"
+    },
+    "hero": {
+      "eyebrow": "Trusted by Thousands",
+      "heading": "Find and book <gradient>trusted doctors</gradient> in seconds.",
+      "sub": "Access the best specialists in the region with one effortless app. Secure, fast, and 100% free for patients.",
+      "cta": "Explore Features",
+      "imageAlt": "Tabibi Patient App Home Screen"
+    },
+    "features": {
+      "heading": "Everything you need for better care.",
+      "sub": "Designed to remove the friction from your healthcare journey.",
+      "cta": "Learn More",
+      "items": [
+        {
+          "eyebrow": "Search",
+          "heading": "Find specialists near you",
+          "description": "Filter by specialty, insurance, and availability to find the right match for your health needs.",
+          "imageAlt": "Search for doctors in Tabibi app"
+        },
+        {
+          "eyebrow": "Verified",
+          "heading": "Read verified patient reviews",
+          "description": "Make informed decisions with real feedback from confirmed patients in our community.",
+          "imageAlt": "View doctor profile and reviews"
+        },
+        {
+          "eyebrow": "Instant",
+          "heading": "Book appointments instantly",
+          "description": "Skip the phone calls. See real-time availability and confirm your slot with one tap.",
+          "imageAlt": "Instant booking confirmation screen"
+        },
+        {
+          "eyebrow": "History",
+          "heading": "Track your medical history",
+          "description": "Access your past visits, prescriptions, and follow-ups in one secure, unified dashboard.",
+          "imageAlt": "Patient health history overview"
+        },
+        {
+          "eyebrow": "Reminders",
+          "heading": "Never miss an appointment",
+          "description": "Get automated reminders and updates directly to your phone so you stay on track.",
+          "imageAlt": "Appointment reminder notification"
+        },
+        {
+          "eyebrow": "Support",
+          "heading": "Dedicated patient support",
+          "description": "Our team is here to help you navigate the system and ensure a smooth experience.",
+          "imageAlt": "In-app support chat interface"
+        }
+      ]
+    },
+    "howItWorks": {
+      "heading": "Care in three simple steps.",
+      "sub": "The fastest path from feeling unwell to feeling better.",
+      "steps": [
+        {
+          "title": "Search",
+          "description": "Tell us your symptom or specialty and find verified doctors nearby."
+        },
+        {
+          "title": "Book",
+          "description": "Choose a time that works for you and book instantly without a call."
+        },
+        {
+          "title": "Visit",
+          "description": "Show up at the clinic and get the care you need. Your history is synced."
+        }
+      ]
+    },
+    "doctors": {
+      "heading": "Top-rated specialists.",
+      "sub": "Meet some of the verified professionals on our platform.",
+      "items": {
+        "sara-khan": { "name": "Dr. Sara Khan", "specialty": "Cardiology" },
+        "omar-haddad": { "name": "Dr. Omar Haddad", "specialty": "Pediatrics" },
+        "layla-mansour": { "name": "Dr. Layla Mansour", "specialty": "Dermatology" },
+        "khaled-younis": { "name": "Dr. Khaled Younis", "specialty": "General Practice" },
+        "mariam-saleh": { "name": "Dr. Mariam Saleh", "specialty": "Dentistry" },
+        "adam-ng": { "name": "Dr. Adam Ng", "specialty": "Orthopedics" }
+      }
+    },
+    "adminPortal": {
+      "eyebrow": "For Clinicians",
+      "heading": "Manage your practice with precision.",
+      "description": "The Tabibi Admin Portal gives you full control over your schedule, patients, and growth.",
+      "imageAlt": "Tabibi Admin Dashboard preview",
+      "management": {
+        "eyebrow": "Advanced",
+        "heading": "Prescriptions and Scheduling",
+        "description": "Seamlessly manage prescriptions and patient flow from any device.",
+        "imageAlt": "Prescription management interface"
+      }
+    },
+    "faq": {
+      "heading": "Frequently Asked Questions",
+      "items": {
+        "how-verified": {
+          "question": "How are doctors verified?",
+          "answer": "Every doctor on Tabibi undergoes a rigorous credentialing process, including license verification and background checks."
+        },
+        "data-privacy": {
+          "question": "Is my medical data secure?",
+          "answer": "Yes. We use enterprise-grade encryption and follow strict HIPAA-aligned protocols to protect your health information."
+        },
+        "pricing": {
+          "question": "How much does Tabibi cost?",
+          "answer": "Tabibi is completely free for patients to find and book appointments. No hidden fees or subscriptions."
+        },
+        "regions": {
+          "question": "Where is Tabibi available?",
+          "answer": "We are currently operating in major metropolitan areas across the Middle East, with more cities coming soon."
+        }
+      }
+    },
+    "finalCta": {
+      "heading": "Ready to experience better healthcare?",
+      "sub": "Join thousands of patients who trust Tabibi for their medical needs.",
+      "cta": "Get Started Now"
+    },
+    "footer": {
+      "brand": {
+        "description": "The fastest way to find and book trusted doctors."
+      },
+      "columns": {
+        "about": {
+          "title": "About",
+          "links": {
+            "our-story": "Our Story",
+            "careers": "Careers",
+            "press": "Press"
+          }
+        },
+        "product": {
+          "title": "Product",
+          "links": {
+            "features": "Features",
+            "doctors": "Doctors",
+            "for-clinics": "For Clinics"
+          }
+        },
+        "legal": {
+          "title": "Legal",
+          "links": {
+            "privacy": "Privacy Policy",
+            "terms": "Terms of Service",
+            "cookies": "Cookie Policy"
+          }
+        },
+        "contact": {
+          "title": "Contact",
+          "links": {
+            "help": "Help Center",
+            "support": "Support Chat",
+            "contact-us": "Contact Us"
+          }
+        }
+      },
+      "copyright": "© {year} Tabibi. All rights reserved."
+    }
+  }
+}

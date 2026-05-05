@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+
+# Environments
+.env*
+!.env.example
+
+# Testing
+coverage/
+playwright-report/
+test-results/
+test_output.txt
+
+# Build artifacts
+*.tsbuildinfo
+
+# OS/IDEs
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Lighthouse
+.lighthouseci/
